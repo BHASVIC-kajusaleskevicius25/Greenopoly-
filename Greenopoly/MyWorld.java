@@ -78,5 +78,7 @@ public class MyWorld extends World
         addObject(slot8,750,200);
         Slot9 slot9 = new Slot9();
         addObject(slot9,750,320);
+        Deck deck = new Deck();
+        addObject(deck,294,448);
     }
 }
