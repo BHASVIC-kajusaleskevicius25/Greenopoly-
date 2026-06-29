@@ -11,4 +11,7 @@ public class Dice extends Actor
     {
         
     }
+    public int getValue(){
+        return 1;
+    }
 }

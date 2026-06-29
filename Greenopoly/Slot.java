@@ -16,6 +16,14 @@ public class Slot extends Actor
     int cost = 0;
     boolean owned = false;
     Player owner; 
+    
+    public Slot()
+    {
+        getImage().scale(100,115);
+        setImage(new GreenfootImage(100,115));
+        
+    }
+    
     public void act()
     {}
     public int getLevel(){
