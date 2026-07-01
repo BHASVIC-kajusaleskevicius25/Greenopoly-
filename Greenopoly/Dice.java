@@ -7,12 +7,14 @@ import greenfoot.*;  // (World, Actor, GreenfootImage, Greenfoot and MouseInfo)
  */
 public class Dice extends Actor
 {   
+    int randomRoll = 0;
     public void act()
     {
         
     }
     public int getValue()
     {
-        return 1;
+        randomRoll = Greenfoot.getRandomNumber(12);
+        return randomRoll;
     }
 }
